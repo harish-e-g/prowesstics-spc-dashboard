@@ -1,0 +1,23 @@
+# Database files (auto-generated, don't share)
+spc_data.db
+spc_data.db-shm
+spc_data.db-wal
+*.db
+*.db-shm
+*.db-wal
+
+# Python cache (auto-generated, not needed)
+__pycache__/
+*.pyc
+*.pyo
+
+# Mac system files (junk files Mac creates)
+.DS_Store
+.DS_Store?
+
+# Editor settings
+.vscode/
+.idea/
+
+# Claude Code config
+.claude/
