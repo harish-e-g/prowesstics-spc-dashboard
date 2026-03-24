@@ -1,6 +1,6 @@
-# SPC Production Dashboard — SUJAN Contitech AVS Pvt. Ltd.
+# SPC Production Dashboard — AutoPrecision Manufacturing Pvt. Ltd.
 
-A real-time **Statistical Process Control (SPC) Dashboard** built for a manufacturing production floor. Simulates live quality data from CNC grinding machines and displays it in a Power BI–style interface.
+A real-time **Statistical Process Control (SPC) Dashboard** built for an automotive component manufacturing production floor. Simulates live quality data from CNC grinding machines and displays it in a Power BI–style interface.
 
 ---
 
@@ -104,7 +104,7 @@ spc-dashboard/
 
 ## Industry Context
 
-This dashboard is a mockup for the **automotive component manufacturing** sector. SUJAN Contitech AVS manufactures precision-engineered parts where dimensional accuracy (measured in microns) is critical. SPC is used to monitor and control grinding processes to ensure parts stay within tolerance before they reach the assembly line.
+This dashboard is a mockup for the **automotive component manufacturing** sector, inspired by real production floor requirements. The use case involves precision-engineered parts where dimensional accuracy (measured in microns) is critical. SPC is used to monitor and control grinding processes to ensure parts stay within tolerance before they reach the assembly line.
 
 ---
 

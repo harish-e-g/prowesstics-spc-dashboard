@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-SPC Dashboard Server — SUJAN Contitech AVS Pvt. Ltd.
+SPC Dashboard Server — AutoPrecision Manufacturing Pvt. Ltd.
 Production-quality server with SQLite, SSE, background simulator.
 """
 
@@ -493,7 +493,7 @@ class Handler(BaseHTTPRequestHandler):
 if __name__ == '__main__':
     print()
     print("  ╔══════════════════════════════════════════════════╗")
-    print("  ║   SUJAN Contitech AVS — SPC Dashboard v2.0      ║")
+    print("  ║   AutoPrecision Manufacturing — SPC Dashboard v2.0║")
     print(f"  ║   Running at: http://localhost:{PORT}               ║")
     print("  ║   Press Ctrl+C to stop                          ║")
     print("  ╚══════════════════════════════════════════════════╝")
