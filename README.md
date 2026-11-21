@@ -8,7 +8,9 @@ A real-time **Statistical Process Control (SPC) Dashboard** built for an automot
 
 ![Dashboard Preview](https://img.shields.io/badge/Status-Live%20Demo-brightgreen)
 
-> Run locally and open `http://localhost:3001` to see the full dashboard.
+**Live:** https://harish-e-g.github.io/prowesstics-spc-dashboard/
+
+The live demo runs entirely in the browser: `public/demo-backend.js` simulates the machines and answers the same `/api` calls as `server.py`. To run with the Python server and SQLite instead, open `http://localhost:3001` after `python3 server.py`.
 
 ---
 
@@ -44,10 +46,10 @@ A real-time **Statistical Process Control (SPC) Dashboard** built for an automot
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/YOUR_USERNAME/spc-dashboard.git
+git clone https://github.com/harish-e-g/prowesstics-spc-dashboard.git
 
 # 2. Go into the folder
-cd spc-dashboard
+cd prowesstics-spc-dashboard
 
 # 3. Start the server
 python3 server.py
@@ -91,12 +93,15 @@ Industry-standard SPC control charts using subgroups of n=5. Includes UCL, LCL, 
 ## Project Structure
 
 ```
-spc-dashboard/
-├── server.py          # Python HTTP server + SQLite + SSE + Simulator
+prowesstics-spc-dashboard/
+├── server.py              # Python HTTP server + SQLite + SSE + Simulator
 ├── public/
-│   ├── index.html     # Dashboard HTML structure
-│   ├── style.css      # Dark theme stylesheet + print styles
-│   └── dashboard.js   # Charts, SSE, alerts, filters, PDF export
+│   ├── index.html         # Dashboard HTML structure
+│   ├── style.css          # Dark theme stylesheet + print styles
+│   ├── dashboard.js       # Charts, SSE, alerts, filters, PDF export
+│   └── demo-backend.js    # In-browser simulator for the static live demo
+├── .github/workflows/
+│   └── deploy-pages.yml   # Publishes public/ to GitHub Pages
 └── README.md
 ```
 

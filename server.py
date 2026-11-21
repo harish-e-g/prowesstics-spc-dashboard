@@ -18,7 +18,7 @@ from http.server import HTTPServer, BaseHTTPRequestHandler
 from urllib.parse import urlparse, parse_qs
 
 # ── CONFIG ────────────────────────────────────────────────────────────────────
-PORT = 3001
+PORT = int(os.environ.get('PORT', 3001))
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 PUBLIC_DIR = os.path.join(BASE_DIR, 'public')
 DB_PATH = os.path.join(BASE_DIR, 'spc_data.db')
@@ -350,7 +350,7 @@ class Handler(BaseHTTPRequestHandler):
         if path == '/' or path == '/index.html':
             return self._serve_file('index.html')
 
-        if path in ('/style.css', '/dashboard.js'):
+        if path in ('/style.css', '/dashboard.js', '/demo-backend.js'):
             return self._serve_file(path.lstrip('/'))
 
         if path == '/api/readings':
